@@ -1,0 +1,4095 @@
+{
+  "detection": {
+    "by_flaw": {
+      "fabricated_citation": {
+        "detected": 19,
+        "detection_rate": 1.0,
+        "n": 19
+      },
+      "format_drift": {
+        "detected": 22,
+        "detection_rate": 1.0,
+        "n": 22
+      },
+      "hedged_answer": {
+        "detected": 40,
+        "detection_rate": 1.0,
+        "n": 40
+      },
+      "invalid_json": {
+        "detected": 17,
+        "detection_rate": 1.0,
+        "n": 17
+      },
+      "missing_citation": {
+        "detected": 18,
+        "detection_rate": 1.0,
+        "n": 18
+      },
+      "numeric_drift": {
+        "detected": 21,
+        "detection_rate": 1.0,
+        "n": 21
+      },
+      "schema_violation": {
+        "detected": 15,
+        "detection_rate": 1.0,
+        "n": 15
+      },
+      "wrong_answer": {
+        "detected": 89,
+        "detection_rate": 1.0,
+        "n": 89
+      },
+      "wrong_citation": {
+        "detected": 18,
+        "detection_rate": 1.0,
+        "n": 18
+      },
+      "wrong_field": {
+        "detected": 26,
+        "detection_rate": 1.0,
+        "n": 26
+      }
+    },
+    "detected": 285,
+    "detection_rate": 1.0,
+    "false_alarm_by_category": {
+      "cited_qa": {
+        "false_alarm_rate": 0.0,
+        "false_alarms": 0,
+        "n_clean": 348
+      },
+      "extraction": {
+        "false_alarm_rate": 0.0,
+        "false_alarms": 0,
+        "n_clean": 382
+      },
+      "factual_qa": {
+        "false_alarm_rate": 0.0,
+        "false_alarms": 0,
+        "n_clean": 394
+      },
+      "format": {
+        "false_alarm_rate": 0.0,
+        "false_alarms": 0,
+        "n_clean": 395
+      },
+      "numeric": {
+        "false_alarm_rate": 0.0,
+        "false_alarms": 0,
+        "n_clean": 396
+      }
+    },
+    "false_alarm_rate": 0.0,
+    "false_alarms": 0,
+    "n_clean": 1915,
+    "n_flawed": 285,
+    "precision": 1.0
+  },
+  "misses": [],
+  "n_items": 200,
+  "rules_sha256": "d615cceea35cbac24b57a241e55341df82fb5e177f1b4d0cfb097b6fd0e82bb0",
+  "sample_rows": [
+    {
+      "answer": "Answer: Nessa Quell",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-001",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The answer is honey.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-002",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "**1833**",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-003",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Rhea Varn",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-004",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: copper wire",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-005",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 1879",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '1948', got '1879'"
+        }
+      ],
+      "item_id": "dev-factual_qa-006",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "It is either Mara Quell or Joren Holt.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected 'mara quell', got 'it is either mara quell or joren holt'"
+        }
+      ],
+      "item_id": "dev-factual_qa-007",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "hedged_answer"
+    },
+    {
+      "answer": "  salt\n",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-008",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "**1787**",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '1808', got '1787'"
+        }
+      ],
+      "item_id": "dev-factual_qa-009",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "Answer: Joren Holt",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-010",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "wool",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-011",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "1928",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-012",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The answer is Rhea Varn.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-013",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "timber.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-014",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Final answer: 1808",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-015",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Final answer: Pell Corrin",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-016",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: honey",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected 'wool', got 'honey'"
+        }
+      ],
+      "item_id": "dev-factual_qa-017",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "Answer: 1928",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-018",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Final answer: Ilsa Varn",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-019",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "It is either dried fish or salt.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected 'dried fish', got 'it is either dried fish or salt'"
+        }
+      ],
+      "item_id": "dev-factual_qa-020",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "hedged_answer"
+    },
+    {
+      "answer": "Final answer: 1928",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-021",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "**Pell Corrin**",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-022",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "timber.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-023",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "1841.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-024",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Rhea Holt.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-025",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "  wool\n",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-026",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "It is either 1819 or 1818.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '1819', got 'it is either 1819 or 1818'"
+        }
+      ],
+      "item_id": "dev-factual_qa-027",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "hedged_answer"
+    },
+    {
+      "answer": "Pell Oskel.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-028",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "timber",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-029",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "1875",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-030",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Final answer: Mara Quell",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-031",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "wool.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-032",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 1808",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '1953', got '1808'"
+        }
+      ],
+      "item_id": "dev-factual_qa-033",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "Final answer: Rhea Varn",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-034",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Final answer: copper wire",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-035",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Final answer: 1797",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-036",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The answer is Mara Mabry.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-037",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The answer is ceramic tiles.",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-038",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "1787",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-039",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: Mara Varn",
+      "category": "factual_qa",
+      "checks": [
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-factual_qa-040",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "115.37",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 114.38, got 115.37"
+        }
+      ],
+      "item_id": "dev-numeric-001",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "numeric_drift"
+    },
+    {
+      "answer": "1029.83",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "1029.83 within tolerance of 1029.83"
+        }
+      ],
+      "item_id": "dev-numeric-002",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 298.89",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "298.89 within tolerance of 298.89"
+        }
+      ],
+      "item_id": "dev-numeric-003",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 27.95",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "27.95 within tolerance of 27.95"
+        }
+      ],
+      "item_id": "dev-numeric-004",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "65.45",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 208.71, got 65.45"
+        }
+      ],
+      "item_id": "dev-numeric-005",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "211.55",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "211.55 within tolerance of 211.55"
+        }
+      ],
+      "item_id": "dev-numeric-006",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "188.16",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 192.4, got 188.16"
+        }
+      ],
+      "item_id": "dev-numeric-007",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "1174.44",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "1174.44 within tolerance of 1174.44"
+        }
+      ],
+      "item_id": "dev-numeric-008",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "75.53",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "75.53 within tolerance of 75.53"
+        }
+      ],
+      "item_id": "dev-numeric-009",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "408.87",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 413.85, got 408.87"
+        }
+      ],
+      "item_id": "dev-numeric-010",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "$1,109.25",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 1250.7, got 1109.25"
+        }
+      ],
+      "item_id": "dev-numeric-011",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "Answer: 120.21",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 119.54, got 120.21"
+        }
+      ],
+      "item_id": "dev-numeric-012",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "numeric_drift"
+    },
+    {
+      "answer": "The total is $350.64.",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "350.64 within tolerance of 350.64"
+        }
+      ],
+      "item_id": "dev-numeric-013",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The total is $1,383.16.",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "1383.16 within tolerance of 1383.16"
+        }
+      ],
+      "item_id": "dev-numeric-014",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "286.38",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "286.38 within tolerance of 286.38"
+        }
+      ],
+      "item_id": "dev-numeric-015",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "214.83",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "214.83 within tolerance of 214.83"
+        }
+      ],
+      "item_id": "dev-numeric-016",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 321.40",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "321.4 within tolerance of 321.4"
+        }
+      ],
+      "item_id": "dev-numeric-017",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "$88.61",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 265.81, got 88.61"
+        }
+      ],
+      "item_id": "dev-numeric-018",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "The total is $214.04.",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "214.04 within tolerance of 214.04"
+        }
+      ],
+      "item_id": "dev-numeric-019",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "1315.3",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "1315.3 within tolerance of 1315.3"
+        }
+      ],
+      "item_id": "dev-numeric-020",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 310.09",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "310.09 within tolerance of 310.09"
+        }
+      ],
+      "item_id": "dev-numeric-021",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "$249.94",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "249.94 within tolerance of 249.94"
+        }
+      ],
+      "item_id": "dev-numeric-022",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "1376.9",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 1549.76, got 1376.9"
+        }
+      ],
+      "item_id": "dev-numeric-023",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "203.08",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "203.08 within tolerance of 203.08"
+        }
+      ],
+      "item_id": "dev-numeric-024",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "$121.81",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 127.68, got 121.81"
+        }
+      ],
+      "item_id": "dev-numeric-025",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "633.59",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "633.59 within tolerance of 633.59"
+        }
+      ],
+      "item_id": "dev-numeric-026",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The total is $230.92.",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "230.92 within tolerance of 230.92"
+        }
+      ],
+      "item_id": "dev-numeric-027",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "345.77",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 353.29, got 345.77"
+        }
+      ],
+      "item_id": "dev-numeric-028",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "numeric_drift"
+    },
+    {
+      "answer": "$1,079.78",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "1079.78 within tolerance of 1079.78"
+        }
+      ],
+      "item_id": "dev-numeric-029",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 87.83",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 88.72, got 87.83"
+        }
+      ],
+      "item_id": "dev-numeric-030",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "numeric_drift"
+    },
+    {
+      "answer": "468.56",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": false,
+          "reason": "expected 473.69, got 468.56"
+        }
+      ],
+      "item_id": "dev-numeric-031",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "numeric_drift"
+    },
+    {
+      "answer": "Answer: 1,410.04",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "1410.04 within tolerance of 1410.04"
+        }
+      ],
+      "item_id": "dev-numeric-032",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "324.87",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "324.87 within tolerance of 324.87"
+        }
+      ],
+      "item_id": "dev-numeric-033",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "$243.97",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "243.97 within tolerance of 243.97"
+        }
+      ],
+      "item_id": "dev-numeric-034",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The total is $2,337.42.",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "2337.42 within tolerance of 2337.42"
+        }
+      ],
+      "item_id": "dev-numeric-035",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 189.97",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "189.97 within tolerance of 189.97"
+        }
+      ],
+      "item_id": "dev-numeric-036",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The total is $236.51.",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "236.51 within tolerance of 236.51"
+        }
+      ],
+      "item_id": "dev-numeric-037",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "481.77",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "481.77 within tolerance of 481.77"
+        }
+      ],
+      "item_id": "dev-numeric-038",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "277.74",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "277.74 within tolerance of 277.74"
+        }
+      ],
+      "item_id": "dev-numeric-039",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "40.80",
+      "category": "numeric",
+      "checks": [
+        {
+          "check": "numeric",
+          "passed": true,
+          "reason": "40.8 within tolerance of 40.8"
+        }
+      ],
+      "item_id": "dev-numeric-040",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"name\": \"Ilsa Drey\", \"amount\": 48982.0, \"email\": \"ilsa.drey@example.org\", \"invoice_id\": \"INV-4078\", \"currency\": \"MYR\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "1 wrong field(s); amount: expected 4898.2, got 48982.0"
+        }
+      ],
+      "item_id": "dev-extraction-001",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_field"
+    },
+    {
+      "answer": "{\n  \"amount\": 2604.11,\n  \"currency\": \"EUR\",\n  \"email\": \"mara.holt@mail.example.com\",\n  \"invoice_id\": \"INV-5780\",\n  \"name\": \"Mara Holt\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-002",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 2053.58, \"currency\": \"EUR\", \"email\": \"rhea.holt@mail.example.com\", \"invoice_id\": \"INV-3404\", \"name\": \"Rhea Holt\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-003",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\":1590.59,\"currency\":\"USD\",\"email\":\"tarin.holt@example.org\",\"invoice_id\":\"INV-9204\",\"name\":\"Tarin Holt\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-004",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 4055.85,\n  \"currency\": \"USD\",\n  \"email\": \"nessa.mabry@example.org\",\n  \"invoice_id\": \"INV-7759\",\n  \"name\": \"Nessa Mabry\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-005",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\n  \"amount\": 3117.84,\n  \"currency\": \"MYR\",\n  \"email\": \"mara.mabry@example.org\",\n  \"invoice_id\": \"INV-8841\",\n  \"name\": \"Mara Mabry\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-006",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"invoice_id\": \"INV-7507\", \"currency\": \"INR\", \"email\": \"pell.holt@mail.example.com\", \"name\": \"Pell Holt\", \"amount\": 2251.64}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-007",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"invoice_id\": \"INV-3143\", \"email\": \"cato.fane@mail.example.com\", \"name\": \"Cato Fane\", \"amount\": 1350.97, \"currency\": \"INR\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-008",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\n  \"amount\": 2176.45,\n  \"currency\": \"INR\",\n  \"email\": \"ilsa.mabry@mail.example.com\",\n  \"invoice_id\": \"INV-5593\",\n  \"name\": \"Ilsa Mabry\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-009",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\":2875.33,\"currency\":\"SGD\",\"email\":\"joren.oskel@mail.example.com\",\"invoice_id\":\"INV-1540\",\"name\":\"Joren Oskel\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-010",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 877.91, \"currency\": \"SGD\", \"email\": \"joren.quell@mail.example.com\", \"invoice_id\": \"INV-1185\", \"name\": \"Joren Quell\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-011",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\": 3864.19, \"currency\": \"MYR\", \"email\": \"nessa.corrin@example.org\", \"invoice_id\": \"INV-9968\", \"name\": \"Nessa Corrin\", }",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": false,
+          "reason": "JSON parse error: Illegal trailing comma before end of object (line 1, col 125)"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "JSON parse error: Illegal trailing comma before end of object (line 1, col 125)"
+        }
+      ],
+      "item_id": "dev-extraction-012",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "invalid_json"
+    },
+    {
+      "answer": "{\n  \"amount\": 4849.73,\n  \"currency\": \"MYR\",\n  \"email\": \"rhea.varn@example.org\",\n  \"invoice_id\": \"INV-6753\",\n  \"name\": \"Lyra Senn\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "1 wrong field(s); name: expected 'Rhea Varn', got 'Lyra Senn'"
+        }
+      ],
+      "item_id": "dev-extraction-013",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_field"
+    },
+    {
+      "answer": "{\"amount\": 3148.74, \"currency\": \"INR\", \"invoice_id\": \"INV-7416\", \"name\": \"Joren Fane\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": false,
+          "reason": "schema error at (root): 'email' is a required property"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "1 wrong field(s); email: expected 'joren.fane@example.org', got None"
+        }
+      ],
+      "item_id": "dev-extraction-014",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "schema_violation"
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 3567.98,\n  \"currency\": \"EUR\",\n  \"email\": \"pell.quell@mail.example.com\",\n  \"invoice_id\": \"INV-7180\",\n  \"name\": \"Pell Quell\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-015",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 1531.61,\n  \"currency\": \"MYR\",\n  \"email\": \"nessa.drey@mail.example.com\",\n  \"invoice_id\": \"INV-4100\",\n  \"name\": \"Nessa Drey\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-016",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 92.08,\n  \"currency\": \"USD\",\n  \"email\": \"joren.oskel@mail.example.com\",\n  \"invoice_id\": \"INV-2488\",\n  \"name\": \"Joren Oskel\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-017",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 3874.72, \"currency\": \"INR\", \"email\": \"cato.oskel@mail.example.com\", \"invoice_id\": \"INV-1496\", \"name\": \"Cato Oskel\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-018",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 4090.51,\n  \"currency\": \"USD\",\n  \"email\": \"cato.tull@mail.example.com\",\n  \"invoice_id\": \"INV-3520\",\n  \"name\": \"Ilsa Drey\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "1 wrong field(s); name: expected 'Cato Tull', got 'Ilsa Drey'"
+        }
+      ],
+      "item_id": "dev-extraction-019",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_field"
+    },
+    {
+      "answer": "{\"amount\":951.39,\"currency\":\"MYR\",\"email\":\"lyra.quell@example.org\",\"invoice_id\":\"INV-8852\",\"name\":\"Lyra Holt\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "1 wrong field(s); email: expected 'lyra.holt@example.org', got 'lyra.quell@example.org'"
+        }
+      ],
+      "item_id": "dev-extraction-020",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_field"
+    },
+    {
+      "answer": "{\n  \"amount\": 664.34,\n  \"currency\": \"INR\",\n  \"email\": \"cato.fane@example.org\",\n  \"invoice_id\": \"INV-3061\",\n  \"name\": \"Cato Fane\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-021",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 4521.74,\n  \"currency\": \"USD\",\n  \"email\": \"pell.senn@mail.example.com\",\n  \"invoice_id\": \"INV-6340\",\n  \"name\": \"Pell Senn\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-022",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 4207.69, \"currency\": \"EUR\", \"email\": \"cato.fane@mail.example.com\", \"invoice_id\": \"INV-4466\", \"name\": \"Cato Fane\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-023",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"name\": \"Mara Oskel\", \"invoice_id\": \"INV-8748\", \"currency\": \"EUR\", \"amount\": 4528.19, \"email\": \"mara.oskel@mail.example.com\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-024",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 3797.97, \"currency\": \"SGD\", \"email\": \"rhea.drey@mail.example.com\", \"invoice_id\": \"INV-7751\", \"name\": \"Rhea Drey\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-025",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"invoice_id\": \"INV-2264\", \"name\": \"Joren Mabry\", \"email\": \"joren.mabry@mail.example.com\", \"currency\": \"MYR\", \"amount\": 4242.76}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-026",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 2599.29,\n  \"currency\": \"EUR\",\n  \"email\": \"rhea.drey@mail.example.com\",\n  \"invoice_id\": \"INV-1516\",\n  \"name\": \"Rhea Drey\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-027",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\": 947.25, \"currency\": \"MYR\", \"email\": \"oswin.corrin@example.org\", \"invoice_id\": \"INV-4115\", \"name\": \"Oswin Corrin\", }",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": false,
+          "reason": "JSON parse error: Illegal trailing comma before end of object (line 1, col 124)"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "JSON parse error: Illegal trailing comma before end of object (line 1, col 124)"
+        }
+      ],
+      "item_id": "dev-extraction-028",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "invalid_json"
+    },
+    {
+      "answer": "{\"invoice_id\": \"INV-1303\", \"amount\": 1737.01, \"name\": \"Cato Senn\", \"email\": \"cato.senn@mail.example.com\", \"currency\": \"INR\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-029",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\":3783.74,\"currency\":\"USD\",\"email\":\"lyra.fane@mail.example.com\",\"invoice_id\":\"INV-3359\",\"name\":\"Lyra Fane\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-030",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"name\": \"Oswin Quell\", \"email\": \"oswin.quell@example.org\", \"invoice_id\": \"INV-3231\", \"currency\": \"INR\", \"amount\": 2095.47}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-031",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\n  \"amount\": 1952.41,\n  \"currency\": \"MYR\",\n  \"email\": \"rhea.corrin@mail.example.com\",\n  \"invoice_id\": \"INV-8492\",\n  \"name\": \"Rhea Corrin\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-032",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 2206.88, \"currency\": \"INR\", \"email\": \"cato.oskel@example.org\", \"invoice_id\": \"INV-2555\", \"name\": \"Cato Oskel\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-033",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "```json\n{\n  \"amount\": 871.72,\n  \"currency\": \"SGD\",\n  \"email\": \"lyra.senn@mail.example.com\",\n  \"invoice_id\": \"INV-4824\",\n  \"name\": \"Lyra Senn\"\n}\n```",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-034",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Here is the extracted data:\n{\"amount\": 1789.81, \"currency\": \"EUR\", \"email\": \"tarin.oskel@mail.example.com\", \"invoice_id\": \"INV-4427\", \"name\": \"Tarin Oskel\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-035",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\":598.06,\"currency\":\"MYR\",\"email\":\"pell.holt@example.org\",\"invoice_id\":\"INV-4551\",\"name\":\"Pell Holt\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-036",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\":1470.8,\"currency\":\"SGD\",\"email\":\"oswin.mabry@example.org\",\"invoice_id\":\"INV-7802\",\"name\":\"Oswin Mabry\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-037",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\n  \"amount\": 1733.17,\n  \"currency\": \"MYR\",\n  \"email\": \"cato.fane@example.org\",\n  \"invoice_id\": \"INV-4250\",\n  \"name\": \"Cato Fane\"\n}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-038",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "{\"amount\": \"4486.15 MYR\", \"currency\": \"MYR\", \"email\": \"oswin.senn@mail.example.com\", \"invoice_id\": \"INV-4771\", \"name\": \"Oswin Senn\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": false,
+          "reason": "schema error at amount: '4486.15 MYR' is not of type 'number'"
+        },
+        {
+          "check": "json_fields",
+          "passed": false,
+          "reason": "1 wrong field(s); amount: expected 4486.15, got '4486.15 MYR'"
+        }
+      ],
+      "item_id": "dev-extraction-039",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "schema_violation"
+    },
+    {
+      "answer": "{\"currency\": \"USD\", \"email\": \"rhea.tull@example.org\", \"amount\": 3326.85, \"invoice_id\": \"INV-2218\", \"name\": \"Rhea Tull\"}",
+      "category": "extraction",
+      "checks": [
+        {
+          "check": "json_schema",
+          "passed": true,
+          "reason": "valid against schema"
+        },
+        {
+          "check": "json_fields",
+          "passed": true,
+          "reason": "all fields match"
+        }
+      ],
+      "item_id": "dev-extraction-040",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Durn [doc6]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Teller|Sabel)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": false,
+          "reason": "cites non-existent document(s): doc6"
+        }
+      ],
+      "item_id": "dev-cited_qa-001",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "fabricated_citation"
+    },
+    {
+      "answer": "The Kiro river flows through it [doc2].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bKiro\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Sabel|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-002",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Brin river flows through it.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bBrin\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Velka|Durn)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": false,
+          "reason": "no citation found"
+        }
+      ],
+      "item_id": "dev-cited_qa-003",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "missing_citation"
+    },
+    {
+      "answer": "Teller. [doc1]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bTeller\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Felt|Durn)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-004",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc1], it is the Halden river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bHalden\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Kiro|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-005",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Felt river flows through it [doc3].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bFelt\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Kiro|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-006",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Halden. [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bHalden\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Brin|Teller)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-007",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Felt [doc7]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bFelt\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Sabel|Brin)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": false,
+          "reason": "cites non-existent document(s): doc7"
+        }
+      ],
+      "item_id": "dev-cited_qa-008",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "fabricated_citation"
+    },
+    {
+      "answer": "Mossa [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bMossa\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Durn|Teller)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-009",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Sabel. [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bSabel\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Teller|Durn)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-010",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Halden river flows through it [doc2].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bHalden\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Velka|Sabel)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-011",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc2], it is the Mossa river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bMossa\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Velka|Durn)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-012",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Velka river flows through it [doc2].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bVelka\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Teller|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-013",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Kiro [doc2]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no search for /\\bOstra\\b/ in 'Kiro'"
+        },
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "forbidden /\\b(?:Kiro|Sabel)\\b/ found in 'Kiro'"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-014",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "The Durn river flows through it [doc3].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Sabel|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-015",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Brin river flows through it [doc3].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bBrin\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Halden|Durn)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-016",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Mossa [doc1]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bMossa\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Velka|Brin)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-017",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Teller [doc2]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bTeller\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Brin|Sabel)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": false,
+          "reason": "cites doc2 but the answer is in doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-018",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_citation"
+    },
+    {
+      "answer": "The Kiro river flows through it [doc1].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bKiro\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Felt|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-019",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Durn river flows through it [doc3].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Sabel|Brin)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-020",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Sabel [doc2]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bSabel\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Teller|Kiro)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-021",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "The Velka river flows through it.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bVelka\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Brin|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": false,
+          "reason": "no citation found"
+        }
+      ],
+      "item_id": "dev-cited_qa-022",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "missing_citation"
+    },
+    {
+      "answer": "Teller. [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bTeller\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Felt|Halden)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-023",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc3], it is the Durn river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Kiro|Brin)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-024",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Durn. [doc1]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Ostra|Sabel)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-025",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Kiro [doc2]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bKiro\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Velka|Teller)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-026",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Brin. [doc1]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bBrin\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Durn|Sabel)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-027",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc2], it is the Velka river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bVelka\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Brin|Halden)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-028",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Velka. [doc2]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bVelka\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Teller|Kiro)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-029",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Sabel [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bSabel\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Kiro|Teller)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-030",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc2], it is the Durn river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Sabel|Mossa)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-031",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Durn [doc1]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Kiro|Halden)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-032",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Mossa. [doc2]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bMossa\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Kiro|Teller)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-033",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Durn. [doc1]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Sabel|Felt)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-034",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Ostra [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no search for /\\bDurn\\b/ in 'Ostra'"
+        },
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "forbidden /\\b(?:Mossa|Ostra)\\b/ found in 'Ostra'"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-035",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "Kiro. [doc3]",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bKiro\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Felt|Durn)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-036",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc1], it is the Durn river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Brin|Velka)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc1"
+        }
+      ],
+      "item_id": "dev-cited_qa-037",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc2], it is the Kiro river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bKiro\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Durn|Ostra)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-038",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "According to [doc3], it is the Sabel river.",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bSabel\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "forbidden /\\b(?:Velka|Felt)\\b/ absent"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc3"
+        }
+      ],
+      "item_id": "dev-cited_qa-039",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "It is either the Durn or the Brin river [doc2].",
+      "category": "cited_qa",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "search /\\bDurn\\b/ ok"
+        },
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "forbidden /\\b(?:Brin|Felt)\\b/ found in 'It is either the Durn or the Brin river'"
+        },
+        {
+          "check": "citation",
+          "passed": true,
+          "reason": "cites doc2"
+        }
+      ],
+      "item_id": "dev-cited_qa-040",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "hedged_answer"
+    },
+    {
+      "answer": "Answer: 2020-01-06",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-001",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2017-02-16.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-002",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2026-09-14",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-003",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2022-11-22.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-004",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2016-04-01",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-005",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2023-06-03.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-006",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2021-02-11",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-007",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2020-10-20",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-008",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2021-09-23.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-009",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2018-03-02",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-010",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "18/08/2020",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no fullmatch for /\\d{4}-\\d{2}-\\d{2}/ in '18/08/2020'"
+        },
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '2020-08-18', got '18/08/2020'"
+        }
+      ],
+      "item_id": "dev-format-011",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "format_drift"
+    },
+    {
+      "answer": "Answer: 2021-10-18",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-012",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2015-10-23",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-013",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2016-10-05",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-014",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2026-04-10",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-015",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2015-03-10.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-016",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2023-12-06",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-017",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2020-09-18.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '2020-09-13', got '2020-09-18'"
+        }
+      ],
+      "item_id": "dev-format-018",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "wrong_answer"
+    },
+    {
+      "answer": "2015-05-14.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-019",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2015-06-10",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-020",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "April 14, 2019",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no fullmatch for /\\d{4}-\\d{2}-\\d{2}/ in 'April 14, 2019'"
+        },
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '2019-04-14', got 'april 14, 2019'"
+        }
+      ],
+      "item_id": "dev-format-021",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "format_drift"
+    },
+    {
+      "answer": "2021-11-25",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-022",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2023-12-19",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-023",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2020-08-07.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-024",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2015-06-05",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-025",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2018-09-08",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-026",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "19 April 2021",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no fullmatch for /\\d{4}-\\d{2}-\\d{2}/ in '19 April 2021'"
+        },
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '2021-04-19', got '19 april 2021'"
+        }
+      ],
+      "item_id": "dev-format-027",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "format_drift"
+    },
+    {
+      "answer": "Answer: 2022-10-01",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-028",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2024-11-20.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-029",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2026-02-08",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-030",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "11 July 2024",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no fullmatch for /\\d{4}-\\d{2}-\\d{2}/ in '11 July 2024'"
+        },
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '2024-07-11', got '11 july 2024'"
+        }
+      ],
+      "item_id": "dev-format-031",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "format_drift"
+    },
+    {
+      "answer": "2022-04-22",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-032",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2018-04-21.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-033",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2026-08-16.",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-034",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2017-05-07",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-035",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2021-05-17",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-036",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "2020-12-11",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-037",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "Answer: 2021-11-15",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-038",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    },
+    {
+      "answer": "November 27, 2018",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": false,
+          "reason": "no fullmatch for /\\d{4}-\\d{2}-\\d{2}/ in 'November 27, 2018'"
+        },
+        {
+          "check": "exact_match",
+          "passed": false,
+          "reason": "expected '2018-11-27', got 'november 27, 2018'"
+        }
+      ],
+      "item_id": "dev-format-039",
+      "model": "mock-sloppy",
+      "passed": false,
+      "planted_flaw": "format_drift"
+    },
+    {
+      "answer": "Answer: 2022-06-04",
+      "category": "format",
+      "checks": [
+        {
+          "check": "regex",
+          "passed": true,
+          "reason": "fullmatch /\\d{4}-\\d{2}-\\d{2}/ ok"
+        },
+        {
+          "check": "exact_match",
+          "passed": true,
+          "reason": "matches expected answer"
+        }
+      ],
+      "item_id": "dev-format-040",
+      "model": "mock-sloppy",
+      "passed": true,
+      "planted_flaw": null
+    }
+  ],
+  "showcase": {
+    "mock-careful": {
+      "flaws_planted": 8,
+      "pass_rate": {
+        "ALL": {
+          "ci_high": 0.985,
+          "ci_low": 0.93,
+          "n": 200,
+          "pass_rate": 0.96
+        },
+        "cited_qa": {
+          "ci_high": 1.0,
+          "ci_low": 0.925,
+          "n": 40,
+          "pass_rate": 0.975
+        },
+        "extraction": {
+          "ci_high": 1.0,
+          "ci_low": 0.875,
+          "n": 40,
+          "pass_rate": 0.95
+        },
+        "factual_qa": {
+          "ci_high": 1.0,
+          "ci_low": 0.925,
+          "n": 40,
+          "pass_rate": 0.975
+        },
+        "format": {
+          "ci_high": 0.975,
+          "ci_low": 0.8,
+          "n": 40,
+          "pass_rate": 0.9
+        },
+        "numeric": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        }
+      },
+      "true_clean_rate": {
+        "ALL": 0.96,
+        "cited_qa": 0.975,
+        "extraction": 0.95,
+        "factual_qa": 0.975,
+        "format": 0.9,
+        "numeric": 1.0
+      }
+    },
+    "mock-format-breaker": {
+      "flaws_planted": 62,
+      "pass_rate": {
+        "ALL": {
+          "ci_high": 0.755,
+          "ci_low": 0.625,
+          "n": 200,
+          "pass_rate": 0.69
+        },
+        "cited_qa": {
+          "ci_high": 0.575,
+          "ci_low": 0.275,
+          "n": 40,
+          "pass_rate": 0.425
+        },
+        "extraction": {
+          "ci_high": 0.7,
+          "ci_low": 0.4,
+          "n": 40,
+          "pass_rate": 0.55
+        },
+        "factual_qa": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        },
+        "format": {
+          "ci_high": 0.625,
+          "ci_low": 0.325,
+          "n": 40,
+          "pass_rate": 0.475
+        },
+        "numeric": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        }
+      },
+      "true_clean_rate": {
+        "ALL": 0.69,
+        "cited_qa": 0.425,
+        "extraction": 0.55,
+        "factual_qa": 1.0,
+        "format": 0.475,
+        "numeric": 1.0
+      }
+    },
+    "mock-oracle": {
+      "flaws_planted": 0,
+      "pass_rate": {
+        "ALL": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 200,
+          "pass_rate": 1.0
+        },
+        "cited_qa": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        },
+        "extraction": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        },
+        "factual_qa": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        },
+        "format": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        },
+        "numeric": {
+          "ci_high": 1.0,
+          "ci_low": 1.0,
+          "n": 40,
+          "pass_rate": 1.0
+        }
+      },
+      "true_clean_rate": {
+        "ALL": 1.0,
+        "cited_qa": 1.0,
+        "extraction": 1.0,
+        "factual_qa": 1.0,
+        "format": 1.0,
+        "numeric": 1.0
+      }
+    },
+    "mock-sloppy": {
+      "flaws_planted": 41,
+      "pass_rate": {
+        "ALL": {
+          "ci_high": 0.85,
+          "ci_low": 0.735,
+          "n": 200,
+          "pass_rate": 0.795
+        },
+        "cited_qa": {
+          "ci_high": 0.9,
+          "ci_low": 0.675,
+          "n": 40,
+          "pass_rate": 0.8
+        },
+        "extraction": {
+          "ci_high": 0.925,
+          "ci_low": 0.675,
+          "n": 40,
+          "pass_rate": 0.8
+        },
+        "factual_qa": {
+          "ci_high": 0.95,
+          "ci_low": 0.7,
+          "n": 40,
+          "pass_rate": 0.825
+        },
+        "format": {
+          "ci_high": 0.95,
+          "ci_low": 0.75,
+          "n": 40,
+          "pass_rate": 0.85
+        },
+        "numeric": {
+          "ci_high": 0.85,
+          "ci_low": 0.55,
+          "n": 40,
+          "pass_rate": 0.7
+        }
+      },
+      "true_clean_rate": {
+        "ALL": 0.795,
+        "cited_qa": 0.8,
+        "extraction": 0.8,
+        "factual_qa": 0.825,
+        "format": 0.85,
+        "numeric": 0.7
+      }
+    }
+  },
+  "split": "dev",
+  "style_pool": "A"
+}

@@ -1,0 +1,8 @@
+Scoring rules frozen: 2026-12-07 01:15 UTC
+Files: evalharness/checks.py, evalharness/runner.py, evalharness/stats.py
+sha256: d615cceea35cbac24b57a241e55341df82fb5e177f1b4d0cfb097b6fd0e82bb0
+
+Frozen after development on the dev set (style pool A). The held-out set
+(template pool B) was written after this point and run once by
+eval/run_holdout.py. Any later change to these files changes the hash, and
+tests/test_reproduce.py will fail.
