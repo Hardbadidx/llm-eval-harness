@@ -228,8 +228,8 @@
   const flaws = Object.keys(D.by_flaw);
   pairBars(document.getElementById("flawbars"), flaws.map(f => ({
     name: f.replace(/_/g, " "),
-    dev: D.by_flaw[f].detection_rate, devN: `${D.by_flaw[f].detected}/${D.by_flaw[f].n}`,
-    hold: H.by_flaw[f].detection_rate, holdN: `${H.by_flaw[f].detected}/${H.by_flaw[f].n}`,
+    dev: D.by_flaw[f].detected / D.by_flaw[f].n, devN: `${D.by_flaw[f].detected}/${D.by_flaw[f].n}`,
+    hold: H.by_flaw[f].detected / H.by_flaw[f].n, holdN: `${H.by_flaw[f].detected}/${H.by_flaw[f].n}`,
   })), 1);
   ticks("ticks1", [0, 0.25, 0.5, 0.75, 1]);
 
@@ -237,9 +237,9 @@
   const cats = Object.keys(D.false_alarm_by_category);
   pairBars(document.getElementById("fabars"), cats.map(c => ({
     name: c.replace(/_/g, " "),
-    dev: D.false_alarm_by_category[c].false_alarm_rate,
+    dev: D.false_alarm_by_category[c].false_alarms / D.false_alarm_by_category[c].n_clean,
     devN: `${D.false_alarm_by_category[c].false_alarms}/${D.false_alarm_by_category[c].n_clean}`,
-    hold: H.false_alarm_by_category[c].false_alarm_rate,
+    hold: H.false_alarm_by_category[c].false_alarms / H.false_alarm_by_category[c].n_clean,
     holdN: `${H.false_alarm_by_category[c].false_alarms}/${H.false_alarm_by_category[c].n_clean}`,
   })), 0.4);
   document.getElementById("ticks2").innerHTML = [0, 0.1, 0.2, 0.3, 0.4].map(v => `<span style="left:${v / 0.4 * 100}%">${pct(v, 0)}</span>`).join("");

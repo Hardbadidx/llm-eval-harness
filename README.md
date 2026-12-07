@@ -103,7 +103,7 @@ The detection study runs 10 single-flaw mock models (each plants its flaw on abo
 |---|---|---|
 | cited_qa | 0/348 (0.0%) | 89/336 (26.5%) |
 | extraction | 0/382 (0.0%) | 0/372 (0.0%) |
-| factual_qa | 0/394 (0.0%) | 72/399 (18.1%) |
+| factual_qa | 0/394 (0.0%) | 72/399 (18.0%) |
 | format | 0/395 (0.0%) | 108/401 (26.9%) |
 | numeric | 0/396 (0.0%) | 0/400 (0.0%) |
 
